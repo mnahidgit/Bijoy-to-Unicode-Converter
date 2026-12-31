@@ -1,19 +1,80 @@
-# Bijoy-to-Unicode-Converter
-Fast &amp; free Windows desktop app to convert Bijoy (SutonnyMJ) Word/Excel files to Nikosh &amp; Unicode without losing formatting.
-# Bijoy to Unicode Converter (Nikosh) v3.0
+# Bijoy to Unicode Converter (Nikosh) v3.0 — বিজয় টু ইউনিকোড ও নিকশ কনভার্টার
 
-Windows 10 ও Windows 11-এর জন্য সম্পূর্ণ ফ্রি **বিজয় (SutonnyMJ) টু নিকশ / ইউনিকোড কনভার্টার** (Word ও Excel Batch Converter)।
+**Windows 10 ও Windows 11**-এর জন্য সম্পূর্ণ ফ্রি, অফলাইন **Bijoy (SutonnyMJ) to Unicode / Nikosh Converter** ডেস্কটপ সফটওয়্যার। কোনো ফরম্যাট, টেবিল বা ডিজাইন নষ্ট না করেই **MS Word (`.docx`)** এবং **MS Excel (`.xlsx`)** ফাইলকে এক ক্লিকেই বিজয় থেকে ইউনিকোড/নিকশ (Nikosh, NikoshBAN, Kalpurush, SolaimanLipi, Vrinda বা Avro কম্প্যাটিবল) বাংলা ফন্টে রূপান্তর করুন।
 
-## ডাউনলোড
-[সর্বশেষ ভার্সন ডাউনলোড করুন (v3.0)](https://github.com/mnahidgit/Bijoy-to-Unicode-Converter/releases/latest)
+> **[📥 সর্বশেষ ভার্সন ডাউনলোড করুন (v3.0 Setup)](https://github.com/mnahidgit/Bijoy-to-Unicode-Converter/releases/latest)**  
+> *(ডাউনলোড পেজে `Assets` থেকে `Bijoy_to_Nikosh_Unicode_v3.0_Setup.exe` ডাউনলোড করুন। সাথে `help.pdf` ইউজার গাইডও পাবেন।)*
 
-## মূল ফিচারসমূহ
-- **Word ও Excel সাপোর্ট:** ফরম্যাট নষ্ট না করে `.docx` ও `.xlsx` কনভার্ট।
-- **ব্যাচ কনভার্সন:** একসাথে অনেক ফাইল ড্র্যাগ অ্যান্ড ড্রপ করুন; ভুল ফাইল হলে ক্রস (×) দিয়ে বাদ দিন।
-- **সহজ ইন্টারফেস:** বাংলা/ইংরেজি ভাষা এবং Dark/Light মোড।
-- **ইনস্টল ওয়ার্নিং এলে:** Windows SmartScreen দেখালে **`More info` → `Run anyway`** ক্লিক করুন।
+---
 
-## টিউটোরিয়াল
-- [YouTube Playlist](https://www.youtube.com/playlist?list=PLETpLJcYakkw)
+## কেন এই সফটওয়্যারটি ব্যবহার করবেন? (সাধারণ সমস্যার সমাধান)
 
-*তৈরি করেছেন: Md. Mamunur Rashid (Nahid)*
+অনেক সময় অফিসিয়াল **Word বা Excel ফাইল বিজয় (SutonnyMJ)** ফন্টে টাইপ করে ইমেইল, WhatsApp বা মোবাইলে পাঠালে বাংলা লেখা ভেঙে যায় (যেমন: `Kg©KZ©v cÖwZ‡eb` এর মতো অস্পষ্ট ইংরেজি/সিম্বল বা বক্স দেখায়)। অনলাইন কনভার্টারে কপি-পেস্ট করে কাজ করলে ফাইলের **টেবিল, বোল্ড, কালার, অ্যালাইনমেন্ট এবং ইংরেজি শব্দ/নম্বর নষ্ট হয়ে যায়**।
+
+এই **Offline Bijoy to Nikosh File Converter** দিয়ে কপি-পেস্ট ছাড়াই সরাসরি পুরো ফাইল নিরাপদে কনভার্ট করা যায়—কোনো ইন্টারনেট সংযোগ ছাড়াই।
+
+---
+
+## মূল ফিচারসমূহ (Key Features)
+
+- **Word ও Excel ফাইল কনভার্টার:** ফরম্যাটিং, টেবিল, বর্ডার, ফন্ট সাইজ ও নম্বর ঠিক রেখে `.docx` ও `.xlsx` ফাইল সরাসরি কনভার্ট করে।
+- **ব্যাচ কনভার্সন (Batch Converter):** একসাথে অনেকগুলো ফাইল **Drag & Drop** করে এক ক্লিকেই কনভার্ট করা যায়।
+- **ফাইল রিমুভ সুবিধা:** ভুলবশত কোনো ফাইল যোগ হলে তালিকার পাশের **ক্রস (`×`)** চিহ্নে ক্লিক করে সহজেই বাদ দেওয়া যায়।
+- **Nikosh ও সকল Unicode ফন্ট সাপোর্ট:** আউটপুট হিসেবে **Nikosh**, **Kalpurush**, **SolaimanLipi** বা অভ্র (Avro) কিবোর্ডে পড়া যায় এমন স্ট্যান্ডার্ড ইউনিকোড ফন্টে কনভার্ট হয়।
+- **ইংরেজি লেখা ও সংখ্যা সুরক্ষিত থাকে:** ফাইলের ইংরেজি টেক্সট বা ফর্মুলা নষ্ট না করে শুধু বিজয় বাংলা ফন্ট রূপান্তর করে।
+- **Dark Mode ও Light Mode:** চোখের আরামের জন্য ডার্ক ও লাইট থিম এবং বাংলা ও ইংরেজি ভাষা পরিবর্তনের সুবিধা।
+- **অফলাইন ও নিরাপদ:** কোনো ফাইল অনলাইনে আপলোড হয় না; সব কাজ আপনার নিজের কম্পিউটারেই হয়। অ্যাডমিন পাসওয়ার্ড ছাড়াই অফিস পিসিতে ইনস্টল করা যায়।
+
+---
+
+## কীভাবে ব্যবহার করবেন? (How to Use)
+
+1. উপরের ডাউনলোড লিংক থেকে **`Bijoy_to_Nikosh_Unicode_v3.0_Setup.exe`** ডাউনলোড করে ইনস্টল করুন।
+2. সফটওয়্যারটি ওপেন করুন এবং আপনার **SutonnyMJ / Bijoy** ফন্টের Word বা Excel ফাইলগুলো বক্সে টেনে ছেড়ে দিন (অথবা ব্রাউজ করে সিলেক্ট করুন)।
+3. **Target Font** হিসেবে `Nikosh` (বা আপনার পছন্দের ইউনিকোড ফন্ট) নির্বাচন করুন।
+4. **`Convert to Unicode`** বাটনে ক্লিক করলেই আলাদা ফোল্ডারে (`Converted_Unicode`) ফরম্যাট ঠিক রেখে নতুন ফাইল সেভ হয়ে যাবে।
+
+---
+
+## ইনস্টল করার সময় Windows Warning (SmartScreen) এলে কী করবেন?
+
+নতুন ও ফ্রি সফটওয়্যার হওয়ায় (কোড-সাইনিং সার্টিফিকেট ছাড়া) Windows Defender / SmartScreen সতর্কবার্তা দেখাতে পারে। এটি সম্পূর্ণ স্বাভাবিক:
+1. নীল রঙের ওয়ার্নিং বক্সে **`More info`** লেখায় ক্লিক করুন।
+2. এরপর নিচে আসা **`Run anyway`** বাটনে ক্লিক করলেই ইনস্টলেশন শুরু হবে।
+
+---
+
+## সচরাচর জিজ্ঞাসিত প্রশ্ন (FAQ)
+
+### ১. বিজয় ফন্টের লেখা মোবাইলে ভাঙা দেখায় কেন?
+মোবাইলে ডিফল্টভাবে `SutonnyMJ` (ASCII/ANSI) ফন্ট থাকে না। তাই **Bijoy লেখা Unicode / Nikosh**-এ কনভার্ট করলে যেকোনো Android, iPhone, WhatsApp, Email ও সরকারি **D-Nothi (নথি)** সিস্টেমে বাংলা পরিষ্কার দেখা যায়।
+
+### ২. SutonnyMJ থেকে Nikosh করলে কি ইংরেজি লেখা ভেঙে যাবে?
+না। সফটওয়্যারটি স্বয়ংক্রিয়ভাবে ফন্ট শনাক্ত করে, তাই সাধারণ ইংরেজি ফন্ট (`Calibri`, `Arial`, `Times New Roman`) ও সংখ্যা অক্ষুণ্ণ থাকে।
+
+### ৩. অভ্র (Avro) বা গুগল ডকসে কাজ করার জন্য এটি কি ব্যবহার করা যাবে?
+হ্যাঁ। কনভার্ট করা ফাইলগুলো স্ট্যান্ডার্ড ইউনিকোড হওয়ায় **Avro Keyboard**, **Google Docs**, **Google Sheets** এবং যেকোনো ওয়েব ব্রাউজারে সহজেই এডিট করা যায়।
+
+### ৪. অনলাইন Bijoy to Unicode Converter-এর চেয়ে এই সফটওয়্যারের সুবিধা কী?
+অনলাইন টুলে শুধু টেক্সট কপি-পেস্ট করতে হয় এবং বড় Excel/Word ফাইলের ডিজাইন নষ্ট হয়ে যায়। এই ডেস্কটপ সফটওয়্যারে **ইন্টারনেট ছাড়াই একসাথে একাধিক ফাইল** ফরম্যাট নষ্ট না করে রূপান্তর করা যায়।
+
+### ৫. সফটওয়্যারটি কি সম্পূর্ণ ফ্রি?
+হ্যাঁ, এটি সবার ব্যবহারের জন্য সম্পূর্ণ ফ্রি।
+
+---
+
+## টিউটোরিয়াল ও ডকুমেন্টেশন
+
+- **ভিডিও টিউটোরিয়াল:** [YouTube Tutorial Playlist](https://www.youtube.com/playlist?list=PLETpLJcYakkw)
+- **ইউজার ম্যানুয়াল (PDF):** রিলিজ পেজের Assets থেকে `help.pdf` ডাউনলোড করুন।
+
+---
+
+## ডেভেলপার (Author)
+
+**Md. Mamunur Rashid (Nahid)**  
+Sub-Assistant Engineer, Department of Public Health Engineering (DPHE), Bogura Sadar, Bangladesh.
+
+---
+
+*Keywords: Bijoy to Unicode Converter, Nikosh Converter, SutonnyMJ to Nikosh, Bijoy to Nikosh Converter Software, Offline Bangla Font Converter, Word Excel Bijoy to Unicode, Batch Bijoy Converter, Bangla Broken Font Fix, D-Nothi Bangla Font Converter, Avro Unicode Converter, Bijoy Classic to Unicode, Free Windows Bangla Converter, বিজয় টু ইউনিকোড কনভার্টার, বিজয় থেকে নিকশ কনভার্টার, ভাঙা বাংলা ফন্ট ঠিক করার সফটওয়্যার, সুতন্নি এমজে টু নিকশ, ওয়ার্ড এক্সেল বিজয় কনভার্টার।*
